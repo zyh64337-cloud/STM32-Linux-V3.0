@@ -1,0 +1,27 @@
+# Keil MDK 编译产物与临时文件
+Output/*.o
+Output/*.d
+Output/*.crf
+Output/*.lst
+Output/*.map
+Output/*.lnp
+Output/*.dep
+Output/*.htm
+Output/*.fed
+Output/*.build_log.htm
+Output/build_log.txt
+Projects/MDK-ARM/*.uvgui.*
+Projects/MDK-ARM/Listings/
+Projects/MDK-ARM/Objects/
+Projects/MDK-ARM/DebugConfig/
+Projects/MDK-ARM/JLinkLog.txt
+
+# Linux 编译产物
+Linux_Gateway/iot_gateway
+*.out
+*.exe
+
+# 系统与编辑器缓存
+.DS_Store
+Thumbs.db
+.vscode/
